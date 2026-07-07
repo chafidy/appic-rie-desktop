@@ -1,0 +1,41 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="stripe1" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b1f8f" />
+      <stop offset="100%" stop-color="#5b21b6" />
+    </linearGradient>
+    <linearGradient id="stripe2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="stripe3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b833dd" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+    <linearGradient id="stripe4" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e6a8ee" />
+      <stop offset="100%" stop-color="#f2d2f7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Bandes en éventail ascendant (signal / croissance) -->
+  <polygon points="220,780 220,620 345,560 345,780" fill="url(#stripe1)" />
+  <polygon points="360,780 360,560 485,500 485,780" fill="url(#stripe2)" />
+  <polygon points="500,780 500,500 625,440 625,780" fill="url(#stripe3)" />
+  <polygon points="700,430 832,368 792,540 715,560" fill="url(#stripe4)" />
+
+  <!-- Cadre du chariot -->
+  <g fill="#1a1a1f">
+    <!-- montant droit du panier -->
+    <rect x="686" y="558" width="76" height="230" rx="36" />
+    <!-- barre inférieure -->
+    <rect x="196" y="780" width="530" height="72" rx="36" />
+    <!-- roues -->
+    <circle cx="292" cy="898" r="56" />
+    <circle cx="632" cy="898" r="56" />
+  </g>
+
+  <!-- Poignée -->
+  <path d="M 712 615 C 745 500 845 500 878 460 C 915 415 935 392 972 386"
+        fill="none" stroke="#1a1a1f" stroke-width="72" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

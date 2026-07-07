@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+*.log
+.DS_Store
+.env
+.env.*
+*.tsbuildinfo
+
+# Config locale Claude Code (spécifique à la machine/session, ne pas partager)
+.claude/settings.local.json
+
+# Clé privée de signature des licences — NE JAMAIS committer ni distribuer.
+license-vendor/
